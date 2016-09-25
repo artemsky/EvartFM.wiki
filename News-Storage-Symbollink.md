@@ -1,1 +1,1 @@
-ln -s /vagrant/storage/app/news /vagrant/public
+ln -s /vagrant/storage/app /vagrant/public
